@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Log in – LegiftShop</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+<main class="wrap"><form class="auth" id="loginForm" novalidate>
+  <h1>Log in</h1>
+  <p id="lmsg" class="msg" role="status"></p>
+  <div class="field"><label for="le">Email</label><input id="le" type="email" autocomplete="email" aria-describedby="e-le" ><small class="field-err" id="e-le"></small></div>
+  <div class="field"><label for="lp">Password</label><input id="lp" type="password" autocomplete="current-password" aria-describedby="e-lp" ><small class="field-err" id="e-lp"></small></div>
+  <button class="add" id="lgo" type="submit">Log in</button>
+  <p>No account yet? <a href="register.html">Create one</a></p>
+</form></main>
+<script src="js/config.js"></script>
+<script src="js/data/seed.js"></script>
+<script src="js/data/storage.js"></script>
+<script src="js/data/products.js"></script>
+<script src="js/data/users.js"></script>
+<script src="js/data/cart.js"></script>
+<script src="js/data/orders.js"></script>
+<script src="js/ui/helpers.js"></script>
+<script src="js/ui/validate.js"></script>
+<script src="js/ui/templates.js"></script>
+<script src="js/ui/layout.js"></script>
+<script src="js/ui/cards.js"></script>
+<script src="js/ui/payment.js"></script>
+<script src="js/ui/admin-panel.js"></script>
+<script src="js/pages/login.js"></script>
+</body>
+</html>

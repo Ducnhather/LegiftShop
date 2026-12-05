@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LegiftShop – Gaming gear second hand</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<main>
+  <section class="wrap hero" id="hero">
+    <div class="hcopy">
+      <h1>Used gaming gear, condition listed on every item</h1>
+      <p>Mice, keyboards, headsets and audio gear from Logitech, Razer, Wooting and more. Most come in the original box. We also take trade-ups and trade-downs in Hanoi.</p>
+      <div class="hbtn"><a class="pill solid lg" href="shop.html">Shop all gear</a><a class="pill lg" href="contact.html#trade-in">Trade in your gear</a></div>
+    </div>
+    <div class="hvisual" id="hvisual"></div>
+  </section>
+  <section class="wrap trust">
+    <div><b>Checked before listing</b>Appearance, warranty status and box are checked on every item</div>
+    <div><b>Warranty dates listed</b>Items still under warranty show the end date</div>
+    <div><b>Trade up or down</b>Swap old gear for new, we settle the difference</div>
+    <div><b>Visit the store</b>No. 11, Alley 804 Bach Dang, Hong Ha, Hanoi</div>
+  </section>
+  <section class="wrap sec" id="deals" hidden><div class="sh"><h2>Hot deals</h2><span class="tag" id="dealMax"></span><a class="more" href="shop.html?flt=sale">View all</a></div><div class="grid" id="dealGrid"></div></section>
+  <section class="wrap sec" id="featured"><div class="sh"><h2>Featured gear</h2><a class="more" href="shop.html">View all gear</a></div><div class="grid" id="featGrid"></div></section>
+  <section class="wrap sec" id="about">
+    <div class="sh"><h2>About LegiftShop</h2></div>
+    <p class="lead">LegiftShop is a store in Hanoi that buys and sells pre-owned gaming gear: mice, keyboards, headsets and audio equipment. Every listing shows its condition, so you know what you are buying before you order.</p>
+    <ol class="steps">
+      <li><span>01</span><b>Check the listing</b><p>Each item shows its condition in percent, whether it is still under warranty and whether the original box is included.</p></li>
+      <li><span>02</span><b>Add to cart and order</b><p>Create an account, add items to your cart and place your order on the website. Only items that are in stock can be added.</p></li>
+      <li><span>03</span><b>Trade in your old gear</b><p>Swap used gear for something else. The shop checks appearance, warranty and box, and settles the price difference.</p></li>
+    </ol>
+  </section>
+  <section class="wrap sec" id="collections"><div class="sh"><h2>Collections</h2></div><div class="tiles" id="tiles"></div></section>
+  <section class="wrap sec" id="categories"><div class="sh"><h2>Shop by category</h2></div><div class="ctiles" id="ctiles"></div></section>
+  <section class="wrap"><div class="sell" id="tradein">
+    <div><h2>Got gear you no longer use?</h2><p>LegiftShop buys and sells pre-owned gaming gear and accepts trade-ups and trade-downs. Call 0982942007 or message us on Zalo.</p></div>
+    <div class="hbtn"><a class="pill" href="contact.html#trade-in">How to trade in</a><a class="pill" href="tel:0982942007">Call 0982 942 007</a></div>
+  </div></section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data/seed.js"></script>
+<script src="js/data/storage.js"></script>
+<script src="js/data/products.js"></script>
+<script src="js/data/users.js"></script>
+<script src="js/data/cart.js"></script>
+<script src="js/data/orders.js"></script>
+<script src="js/ui/helpers.js"></script>
+<script src="js/ui/validate.js"></script>
+<script src="js/ui/templates.js"></script>
+<script src="js/ui/layout.js"></script>
+<script src="js/ui/cards.js"></script>
+<script src="js/ui/payment.js"></script>
+<script src="js/ui/admin-panel.js"></script>
+<script src="js/pages/home.js"></script>
+</body>
+</html>

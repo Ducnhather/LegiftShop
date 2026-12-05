@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orders – LegiftShop</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="orders">
+<main class="wrap sec" style="padding-bottom:96px">
+  <div class="sh"><h1>Orders</h1><span class="tag" id="orderCount"></span></div>
+  <ul class="legend">
+    <li><b>New</b> The order was just placed. The shop has not handled it yet.</li>
+    <li><b>Confirmed</b> The shop checked the order with the customer and is preparing it.</li>
+    <li><b>Delivered</b> The customer received the items.</li>
+    <li><b>Cancelled</b> The order was cancelled. The items go back into stock.</li>
+  </ul>
+  <div class="tools">
+    <select id="statusFilter" aria-label="Filter by status">
+      <option value="">All statuses</option><option>New</option><option>Confirmed</option><option>Delivered</option><option>Cancelled</option>
+    </select>
+  </div>
+  <div id="orderList"></div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data/seed.js"></script>
+<script src="js/data/storage.js"></script>
+<script src="js/data/products.js"></script>
+<script src="js/data/users.js"></script>
+<script src="js/data/cart.js"></script>
+<script src="js/data/orders.js"></script>
+<script src="js/ui/helpers.js"></script>
+<script src="js/ui/validate.js"></script>
+<script src="js/ui/templates.js"></script>
+<script src="js/ui/layout.js"></script>
+<script src="js/ui/cards.js"></script>
+<script src="js/ui/payment.js"></script>
+<script src="js/ui/admin-panel.js"></script>
+<script src="js/pages/orders.js"></script>
+</body>
+</html>

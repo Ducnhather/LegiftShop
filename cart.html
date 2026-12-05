@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My cart – LegiftShop</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+<main class="wrap sec" style="padding-bottom:96px">
+  <div class="sh"><h1>My cart</h1><span class="tag" id="cartCount"></span></div>
+  <div class="cart-empty" id="orderDone" hidden></div>
+  <div class="cart-empty" id="cartEmpty" hidden><p>Your cart is empty.</p><a class="pill solid lg" href="shop.html">Browse gear</a></div>
+  <div class="cartpage" id="cartBody">
+    <div class="clist" id="cartList"></div>
+    <aside class="summary">
+      <h2>Order summary</h2>
+      <div class="srow"><span>Items</span><b id="sumCount">0</b></div>
+      <div class="srow total"><span>Total</span><b id="sumTotal">0₫</b></div>
+      <form id="orderForm" novalidate>
+        <div class="field"><label for="on">Full name</label><input id="on" type="text" autocomplete="name" aria-describedby="e-on" ><small class="field-err" id="e-on"></small></div>
+        <div class="field"><label for="op">Phone number</label><input id="op" type="tel" autocomplete="tel" aria-describedby="e-op" ><small class="field-err" id="e-op"></small></div>
+        <div class="field"><label for="oa">Delivery address</label><input id="oa" type="text" autocomplete="street-address" aria-describedby="e-oa" ><small class="field-err" id="e-oa"></small></div>
+        <div class="field"><label for="onote">Note (optional)</label><textarea id="onote" rows="2" aria-describedby="e-onote"></textarea><small class="field-err" id="e-onote"></small></div>
+        <fieldset class="pay">
+          <legend>Payment method</legend>
+          <label><input type="radio" name="pay" value="cod" checked> Cash on delivery</label>
+          <label id="payBank" hidden><input type="radio" name="pay" value="bank"> Bank transfer (scan a QR code)</label>
+        </fieldset>
+        <p id="omsg" class="msg" role="status"></p>
+        <button class="add" type="submit" style="width:100%;height:44px">Place order</button>
+      </form>
+            <button class="pill" id="clearCart" style="margin-top:12px">Clear cart</button>
+    </aside>
+  </div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data/seed.js"></script>
+<script src="js/data/storage.js"></script>
+<script src="js/data/products.js"></script>
+<script src="js/data/users.js"></script>
+<script src="js/data/cart.js"></script>
+<script src="js/data/orders.js"></script>
+<script src="js/ui/helpers.js"></script>
+<script src="js/ui/validate.js"></script>
+<script src="js/ui/templates.js"></script>
+<script src="js/ui/layout.js"></script>
+<script src="js/ui/cards.js"></script>
+<script src="js/ui/payment.js"></script>
+<script src="js/ui/admin-panel.js"></script>
+<script src="js/pages/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Create account – LegiftShop</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+<main class="wrap"><form class="auth" id="registerForm" novalidate>
+  <h1>Create account</h1>
+  <p>Sign up to place orders. It takes a minute.</p>
+  <div class="field"><label for="rn">Full name</label><input id="rn" type="text" autocomplete="name" aria-describedby="e-rn" ><small class="field-err" id="e-rn"></small></div>
+  <div class="field"><label for="re">Email</label><input id="re" type="email" autocomplete="email" aria-describedby="e-re" ><small class="field-err" id="e-re"></small></div>
+  <div class="field"><label for="rph">Phone number</label><input id="rph" type="tel" autocomplete="tel" aria-describedby="e-rph" ><small class="field-err" id="e-rph"></small></div>
+  <div class="field"><label for="rp">Password</label><input id="rp" type="password" autocomplete="new-password" aria-describedby="e-rp" ><small class="field-err" id="e-rp"></small></div>
+  <p class="hint">At least 8 characters, with a letter and a number.</p>
+  <div class="field"><label for="rc">Confirm password</label><input id="rc" type="password" autocomplete="new-password" aria-describedby="e-rc" ><small class="field-err" id="e-rc"></small></div>
+  <p id="rmsg" class="msg bad" role="alert"></p>
+  <button class="add" id="rgo" type="submit">Create account</button>
+  <p>Already registered? <a href="login.html">Log in</a></p>
+</form></main>
+<script src="js/config.js"></script>
+<script src="js/data/seed.js"></script>
+<script src="js/data/storage.js"></script>
+<script src="js/data/products.js"></script>
+<script src="js/data/users.js"></script>
+<script src="js/data/cart.js"></script>
+<script src="js/data/orders.js"></script>
+<script src="js/ui/helpers.js"></script>
+<script src="js/ui/validate.js"></script>
+<script src="js/ui/templates.js"></script>
+<script src="js/ui/layout.js"></script>
+<script src="js/ui/cards.js"></script>
+<script src="js/ui/payment.js"></script>
+<script src="js/ui/admin-panel.js"></script>
+<script src="js/pages/register.js"></script>
+</body>
+</html>
